@@ -1,0 +1,18 @@
+{
+  ".streamlit/config.toml": "f947c2eaa080d6c43f123ed1efd7c106957a21a28873aa0df3f795953fbf4d51",
+  "README.md": "ce119c1862bce81e81237d3a70b6107bb991c01f3c3e59596563d75ccd3e5066",
+  "app.py": "15ff940707850b3238e191fc6c20f8e4f711ed2a263cab133377bc720a2551fd",
+  "pyproject.toml": "d6f9a698af40eb9efd4868778abf525084a0545fe85b25aebbbbe17186d42fb6",
+  "requirements.txt": "0cac0e472eba3359aa79e9674ff11a5fd0484b9c465fc1cb774c30938edcc5d7",
+  "src/saferev/__init__.py": "babb3bede13808b5ad99d599a9530d0c9dbf7c0850151536fa430a989d793871",
+  "src/saferev/bounded_http.py": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+  "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+  "src/saferev/operations/__init__.py": "e5c2ec81e4b44b234c012809b50a42004af00a32a5d1ebfb221f46ef0eddb273",
+  "src/saferev/operations/contracts.py": "df2d7f9ecebafa98579fab6f9fb84d3a91abc0513dd62cc569568f2478bddc18",
+  "src/saferev/operations/publication.py": "1b16dac001ccafbd51b458d3595e2aeacddadb4ff7df40bb11862bd00af10a46",
+  "src/saferev/research_contract.py": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+  "src/saferev/research_model.py": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
+  "src/saferev/schemas.py": "d1a8099cb6ff30a014b7ba912f1960f15be4228e109501b6b38c36f71fae2cde",
+  "src/saferev/ui/__init__.py": "efd6a9a921f9920bb760e178e6e74efadcfe7ee7b88fbc8f5b4419d11463c0f4",
+  "src/saferev/ui/public.py": "384d52bc304d53ce9eadb03372c78e7d6821dea15c3bb079eec9e9168475a09f"
+}
