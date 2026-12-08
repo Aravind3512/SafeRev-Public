@@ -1,5 +1,5 @@
 {
-  ".streamlit/config.toml": "f947c2eaa080d6c43f123ed1efd7c106957a21a28873aa0df3f795953fbf4d51",
+  ".streamlit/config.toml": "abc57d2edc90e78faa151bc1467c545a84967579f139e71c23092d7a55e5a5de",
   "README.md": "ce119c1862bce81e81237d3a70b6107bb991c01f3c3e59596563d75ccd3e5066",
   "app.py": "15ff940707850b3238e191fc6c20f8e4f711ed2a263cab133377bc720a2551fd",
   "pyproject.toml": "d6f9a698af40eb9efd4868778abf525084a0545fe85b25aebbbbe17186d42fb6",
@@ -14,5 +14,5 @@
   "src/saferev/research_model.py": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
   "src/saferev/schemas.py": "d1a8099cb6ff30a014b7ba912f1960f15be4228e109501b6b38c36f71fae2cde",
   "src/saferev/ui/__init__.py": "efd6a9a921f9920bb760e178e6e74efadcfe7ee7b88fbc8f5b4419d11463c0f4",
-  "src/saferev/ui/public.py": "384d52bc304d53ce9eadb03372c78e7d6821dea15c3bb079eec9e9168475a09f"
+  "src/saferev/ui/public.py": "4dd2c39509bc5357a0c31be39314e7ddccf62f5b51daa49eb6e8c25c2a8425fc"
 }

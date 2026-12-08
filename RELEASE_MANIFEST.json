@@ -3,11 +3,11 @@
   "status": "EMPTY_NOT_QUALIFIED",
   "files": {
     ".streamlit/config.toml": {
-      "sha256": "f947c2eaa080d6c43f123ed1efd7c106957a21a28873aa0df3f795953fbf4d51",
+      "sha256": "abc57d2edc90e78faa151bc1467c545a84967579f139e71c23092d7a55e5a5de",
       "bytes": 190
     },
     "EXPORT_MANIFEST.json": {
-      "sha256": "5d591623d54ff9da0cea367e63941d7aa97facb785e6a55826cc1e07794ef9b3",
+      "sha256": "7f313496d9cb8d8a7fbf10aa6401db66aa17ba7b4940a52e0c3896ac27747a9a",
       "bytes": 1572
     },
     "README.md": {
@@ -71,8 +71,8 @@
       "bytes": 65
     },
     "src/saferev/ui/public.py": {
-      "sha256": "384d52bc304d53ce9eadb03372c78e7d6821dea15c3bb079eec9e9168475a09f",
-      "bytes": 10233
+      "sha256": "4dd2c39509bc5357a0c31be39314e7ddccf62f5b51daa49eb6e8c25c2a8425fc",
+      "bytes": 21160
     }
   }
 }
